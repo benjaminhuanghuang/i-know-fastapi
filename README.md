@@ -12,7 +12,6 @@ A production-style task/workspace management API built to demonstrate modern Fas
 - **uv** for dependency management, **Ruff** for lint/format, **mypy** strict
 - **pytest** (async, sqlite in-memory for fast tests; testcontainers for real-PG integration tests)
 - **Docker Compose** for local `api` + `worker` + `db` + `redis`
-- GitHub Actions CI
 
 ## Architecture
 
